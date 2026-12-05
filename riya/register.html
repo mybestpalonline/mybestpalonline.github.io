@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+  <title>Riya ki Rasoi</title>
+</head>
+<body>
+  <h1>Chai Class Registration</h1>
+  <form action="" method="get">
+    <p><label for="naam">Naam</label>
+      <input type="text" id="naam" name="naam"
+             placeholder="Apna naam likho"></p>
+    <p><label for="email">Email</label>
+      <input type="email" id="email" name="email"></p>
+    <p><label for="phone">Phone</label>
+      <input type="tel" id="phone" name="phone"
+             maxlength="10"></p>
+    <p><label for="umar">Umar</label>
+      <input type="number" id="umar" name="umar"
+             min="10" max="60"></p>
+    <p><label for="pass">Password</label>
+      <input type="password" id="pass" name="pass"></p>
+    <p><label for="din">Class ki date</label>
+      <input type="date" id="din" name="din"></p>
+    <fieldset>
+      <legend>Class ka samay</legend>
+      <input type="radio" id="subah" name="samay" value="subah">
+      <label for="subah">Subah 8 baje</label>
+      <input type="radio" id="shaam" name="samay" value="shaam">
+      <label for="shaam">Shaam 6 baje</label>
+    </fieldset>
+    <fieldset>
+      <legend>Add-ons</legend>
+      <input type="checkbox" id="adrak" name="addon" value="adrak">
+      <label for="adrak">Adrak chai</label>
+      <input type="checkbox" id="masala" name="addon" value="masala" checked>
+      <label for="masala">Masala chai</label>
+      <input type="checkbox" id="biscuit" name="addon" value="biscuit">
+      <label for="biscuit">Biscuit</label>
+    </fieldset>
+    <input type="submit" value="Register">
+  </form>
+</body>
+</html>

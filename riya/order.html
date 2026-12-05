@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+  <title>Riya ki Rasoi</title>
+</head>
+<body>
+  <h1>Chai Order Karo</h1>
+  <form action="" method="get">
+    <p><label for="naam">Naam</label>
+      <input type="text" id="naam" name="naam"
+             required minlength="3" autofocus></p>
+    <p><label for="phone">Phone</label>
+      <input type="tel" id="phone" name="phone"
+             pattern="[0-9]{10}" autocomplete="tel"
+             title="10 digit ka number likho"></p>
+    <p><label for="chai">Chai</label>
+      <select id="chai" name="chai" required>
+        <option value="">Chai chuno</option>
+        <optgroup label="Chai">
+          <option value="masala">Masala Chai</option>
+          <option value="adrak">Adrak Chai</option>
+          <option value="elaichi">Elaichi Chai</option>
+        </optgroup>
+        <optgroup label="Snacks">
+          <option value="samosa">Samosa</option>
+          <option value="pakode">Pakode</option>
+        </optgroup>
+      </select></p>
+    <p><label for="area">Area</label>
+      <input list="areas" id="area" name="area"></p>
+    <datalist id="areas">
+      <option value="Model Town">
+      <option value="Sarabha Nagar">
+      <option value="Dugri">
+    </datalist>
+    <p><label for="pata">Address</label><br>
+      <textarea id="pata" name="pata" rows="4" required
+                placeholder="Ghar ka pata likho"></textarea></p>
+    <button type="submit">Order karo ☕</button>
+    <button type="reset">Saaf karo</button>
+  </form>
+</body>
+</html>
